@@ -1,2 +1,5 @@
 ### TODO
 
+* comments
+* graphics
+
